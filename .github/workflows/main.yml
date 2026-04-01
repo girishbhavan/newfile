@@ -1,0 +1,11 @@
+name: My 2 one
+'on':
+  push: null
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Run command
+        run: echo "Pipeline working!"
